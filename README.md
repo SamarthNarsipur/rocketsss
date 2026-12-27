@@ -5,7 +5,7 @@
 ## What is It?
 ### A very basic, first time build showing the working of a rocket
 So, I love rockets and rockets love me and I want to share this love to everyone! : )
-As my first ever coding project, I built this html only website about rockets.
+As my first ever coding project, I built this html only website about rockets. Click on the webpage once for cool music!!! ^_^
 ## How do I run it?
 It is just a basic html website my lord, just go to the pages and click on the live link and it will take you to my masterpiece!
 OR CLICK https://samarthnarsipur.github.io/rocketsss/
