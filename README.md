@@ -8,6 +8,7 @@ So, I love rockets and rockets love me and I want to share this love to everyone
 As my first ever coding project, I built this html only website about rockets.
 ## How do I run it?
 It is just a basic html website my lord, just go to the pages and click on the live link and it will take you to my masterpiece!
+OR CLICK https://samarthnarsipur.github.io/rocketsss/
 
 <img width="1900" height="910" alt="image" src="https://github.com/user-attachments/assets/6dd81b6d-0db5-4a21-a32b-3d4cd748cd98" />
 
